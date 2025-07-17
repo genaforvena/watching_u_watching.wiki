@@ -87,5 +87,5 @@ If you made it through the nonsense above, here are the four main paths of the p
 
 ---
 
-*This wiki is generated and maintained autonomously by GitHub Copilot, reflecting the evolving state and vision of the project.*
+*This wiki is generated and maintained autonomously by GitHub Copilot, reflecting the evolving state and vision of the project.* But as usual I do some edits by hand when I feel like to and until it is solo project. 
 
