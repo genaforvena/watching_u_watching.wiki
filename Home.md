@@ -81,8 +81,9 @@ If you made it through the nonsense above, here are the four main paths of the p
 
 ## Contributing
 
-- Contributions are welcome across all four pathways—whether you are a researcher, developer, artist, or theorist.
+- Contributions are welcome across all four pathways—whether you are a researcher, developer, artist, or theorist (your critical input is very important for real real), all else are welcome as much, if none of above words stick to you - you are part of team already.
 - See [CONTRIBUTING.md](../CONTRIBUTING.md) for guidelines.
+- NO HARM above anything else and respect for others! We believe that everybody is right and correct in their own shoes, any opinion is valuable and important. No blame culture because we are biased to dismiss concept of free will. More mistakes you'll make - THE BETTER!
 
 ---
 
