@@ -4,9 +4,23 @@
 
 ---
 
-## Project Overview
+## What Is This?
 
-**watching_u_watching** is an interdisciplinary framework for studying, auditing, and creatively engaging with AI systems, human decision-making, and the emergent behaviors at the intersection of technology, ethics, and art. The project is organized around four main pathways, each offering a unique lens for research, experimentation, and critical reflection.
+For now, this is a machine-driven attempt to make a rhizome, to prove to myself that I am schizo—either in the Deleuzian sense or just simply mad. Abrasive and provocative aspects of it are intentional, to make sure that any future collaborators (if any) are aware that I ain't got no time for western lessons. Contradictions are intentional and are the driving force for it all.
+
+Our motto: **"To always win aim to lose, be reckless and careful, to unsee is much harder than to see. A new mystery sings in your bones?"**
+
+There is no goal to attract a lot of people. There is a goal to simply explore, to be curious, and to be stupid. All that we do is fake for real—the only real we believe in. "The truth lies between a lie and a fiction."
+
+If bones are not making a whistle in you, reader, that is great! We fully support you, and we do it because we don't know how else to live since we started. We are one human body now, yet we are a parliament and madness, but it's fun. It's neither art, nor science, nor technology—it just is. There is no sense or judgment, just a collection of data points of experience, an attempt to attempt.
+
+We say all this to be misunderstood and dismissed right off with poses and to make sure that we invite critique—we feed on it, we need it. This missaying is a way to filter out critics who do not engage in actual things, but judge the mad hands that prompted this as if it matters.
+
+The main goal is still the same: **explore and try to learn more.**
+
+---
+
+If you made it through the nonsense above, here are the four main paths of the project. One task does not exclude the other. We welcome all who managed to get through:
 
 ---
 
@@ -21,13 +35,18 @@
 
 ---
 
-### 2. Human-Based Decision Applications
 
-- **Purpose:** Apply the framework to audit, support, or augment human decision-making processes.
+### 2. Human-Based Decision Applications (Classic Correspondence & Paired Audit Studies, Automated)
+
+- **Purpose:** To use 50-year-old manual techniques—classic correspondence and paired audit studies—combined with default, non-PII tooling from computer science, to enable transparent, replicable, and scalable studies. The ambition is to automate what once required 1,000+ people, and to do so with nothing new: only proven methods, no hype, no shortcuts. Only change is constant, and our ethics.
 - **Features:**
-  - Tools for simulating human-in-the-loop scenarios.
-  - Comparative studies of human and AI responses to identical audit cases.
-  - Mechanisms for tracking, logging, and analyzing human decisions alongside AI outputs.
+  - Automation of classic correspondence and paired audit studies (see: Bertrand & Mullainathan 2004, "Are Emily and Greg More Employable than Lakisha and Jamal?"; Pager 2003, "The Mark of a Criminal Record"; and many more).
+  - Use of only public domain, well-documented, and replicable methods—no proprietary or black-box tools.
+  - All data, code, and results are public domain. No profit, ever.
+  - Critique is not something to avoid, but the main way to learn. We invite it, we need it.
+  - The only innovation is scale and transparency: making it possible to replicate and extend classic social science studies with automation, not invention.
+
+---
 
 ---
 
