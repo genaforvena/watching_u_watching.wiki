@@ -72,6 +72,7 @@ If you made it through the nonsense above, here are the four main paths of the p
 
 ## Getting Started
 
+- Look in the mirror and see the mirror.
 - See the [README](../README.md) for installation and usage instructions.
 - Explore the `audit_cases/`, `implementations/`, and `docs/` directories for examples, documentation, and guides.
 - For a deep dive into the Cryptohauntological Probe, see [`implementations/cryptohauntological_probe/spectre_probe.py`](../implementations/cryptohauntological_probe/spectre_probe.py) and its [algorithm overview](../README.md#core-idea-self-propagating-false-memory-spectre-algorithm).
